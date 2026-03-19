@@ -1,0 +1,13 @@
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+  padding-right: 2rem;
+}
+div{
+  text-align: center;
+}
+p{
+    text-align: end;
+    text-decoration: underline;
+    font-weight: bold;
+}
